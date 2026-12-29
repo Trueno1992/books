@@ -1,0 +1,83 @@
+java
+https://www.cnblogs.com/souyunku/p/17955045
+https://www.ddkk.com/category/java/jvm/8/index.html
+https://blog.csdn.net/AlbertFly/article/details/78910060
+https://blog.51cto.com/u_16213332/11758229
+https://cloud.tencent.com/developer/article/2357779
+java 怎么将依赖的jar包一起打包
+
+
+socket-urls
+Linux下的C++ socket编程实例
+https://www.cnblogs.com/wuyepeng/p/9737583.html
+https://www.cnblogs.com/wuyepeng/tag/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/default.html?page=2
+https://www.cnblogs.com/wuyepeng/p/9721546.html
+https://www.cnblogs.com/wuyepeng/p/9726771.html
+https://www.cnblogs.com/wuyepeng/p/9735978.html
+https://blog.csdn.net/baidu_41388533/article/details/110134366
+https://blog.csdn.net/buknow/article/details/107018954
+https://www.cnblogs.com/lodger47/p/14748365.html
+https://blog.csdn.net/richerg85/article/details/7540152
+https://www.cnblogs.com/xiangwang1/p/12180092.html
+https://blog.csdn.net/qintaiwu/article/details/73438194
+https://zhuanlan.zhihu.com/p/428730584
+https://www.cnblogs.com/ppzhang/p/12923580.html
+https://zhuanlan.zhihu.com/p/510222767
+https://zhuanlan.zhihu.com/p/645460951
+https://blog.csdn.net/lifelord/article/details/78386789
+https://blog.csdn.net/woay2008/article/details/72773495
+https://blog.csdn.net/JMW1407/article/details/108636657
+https://www.cnblogs.com/yinguojin/p/16644677.html
+https://blog.csdn.net/scaleqiao/article/details/46056349
+https://segmentfault.com/a/1190000044318561
+https://www.cnblogs.com/bastard/archive/2013/04/10/3012724.html
+https://zhuanlan.zhihu.com/p/16737296138
+https://blog.csdn.net/qq_72112924/article/details/138224418
+https://it.sohu.com/a/741270826_121328006
+https://blog.csdn.net/weixin_45583303/article/details/119984861
+https://xie.infoq.cn/article/99c014e8ecdad2778a045c2ca
+https://blog.csdn.net/qq_44836676/article/details/124909569
+内核协议栈的数据包怎么找到对应的socket
+
+线程池
+非常好的文章：  https://zhuanlan.zhihu.com/p/597363818
+迭代器：        https://blog.csdn.net/m0_61088872/article/details/137992840
+模版：          https://blog.csdn.net/m0_52902391/article/details/120614881
+arp：           https://blog.csdn.net/fsdfafsdsd/article/details/137205237
+condition_variable https://developer.aliyun.com/article/1463812
+条件变量：      https://blog.csdn.net/xhtchina/article/details/90572762
+this_thread:    https://zhuanlan.zhihu.com/p/721702569
+wait_for:       https://blog.csdn.net/weixin_55491446/article/details/129975772
+线程池：        https://blog.csdn.net/m0_73959697/article/details/143456612
+创建线程：      https://zhuanlan.zhihu.com/p/608294984
+线程传参数：    https://zhuanlan.zhihu.com/p/608944921
+刻意练习：      https://segmentfault.com/a/1190000043357952
+
+
+cmake
+https://zhuanlan.zhihu.com/p/628905558
+https://cloud.tencent.com/developer/article/2168467
+https://blog.csdn.net/ZBraveHeart/article/details/132736292
+https://blog.csdn.net/feitingfj/article/details/121105296
+https://aiden-dong.github.io/2019/07/20/CMake%E6%95%99%E7%A8%8B%E4%B9%8BCMake%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%BA%94%E7%94%A8/
+https://zhjwpku.com/2019/11/15/cmake-basic-commands-intro.html
+https://www.cnblogs.com/getonechao/p/18072653
+https://www.jianshu.com/p/e6b3b8202aa0
+
+rpc
+https://www.cnblogs.com/chengxuyuancc/p/5245749.html
+https://www.cnblogs.com/mengfanrong/p/4724731.html
+
+汤普森采样-urls
+如何通俗理解 beta 分布？ https://www.zhihu.com/question/30269898
+Beta分布及其应用         https://blog.csdn.net/df19900725/article/details/78036795/
+概率密度                 https://baike.baidu.com/item/%E6%A6%82%E7%8E%87%E5%AF%86%E5%BA%A6/7480911
+汤普森采样               https://blog.csdn.net/weixin_45265581/article/details/106158676
+C++11带来的随机数生成器  https://www.cnblogs.com/egmkang/archive/2012/09/06/2673253.html
+伪随机数生成             https://zh.cppreference.com/w/cpp/numeric/random
+常用概率分布总结(1)      https://zhuanlan.zhihu.com/p/52460193
+
+
+汇编
+https://zhuanlan.zhihu.com/p/445370044
+https://zhuanlan.zhihu.com/p/259625135
